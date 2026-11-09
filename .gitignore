@@ -8,8 +8,14 @@
 
 # Node
 /node_modules
-npm-debug.log
-yarn-error.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Capacitor Native Platforms (Optionnel mais recommandé pour les builds CI/CD)
+# Laissez commenté ou supprimez ces lignes si vous préférez versionner le dossier android/ sur GitHub
+# /android
+# /ios
 
 # IDEs and editors
 .idea/
