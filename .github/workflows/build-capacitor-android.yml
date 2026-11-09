@@ -37,7 +37,7 @@ jobs:
 
       - name: Sync Capacitor Android
         run: |
-          npx cap sync android
+          npx @capacitor/cli sync android
 
       - name: Build Android APK (Debug)
         run: |
