@@ -1,0 +1,5135 @@
+{
+  "description": "Geopolitical Strategy Dataset with global ratings (0-100 scale) for all recognized countries.",
+  "total_countries": 196,
+  "ranking_categories": [
+    "economic_power",
+    "military_power",
+    "monetary_stability",
+    "industrial_capacity",
+    "technological_level",
+    "energy_independence",
+    "environmental_resilience",
+    "internal_security",
+    "political_stability",
+    "education_human_capital",
+    "diplomatic_influence"
+  ],
+  "countries": [
+    {
+      "name": "United States",
+      "code": "US",
+      "capital": "Washington, D.C.",
+      "region": "Americas",
+      "global_power_score": 94.8,
+      "geopolitical_ratings": {
+        "economic_power": 98,
+        "military_power": 99,
+        "monetary_stability": 95,
+        "industrial_capacity": 92,
+        "technological_level": 98,
+        "energy_independence": 85,
+        "environmental_resilience": 70,
+        "internal_security": 78,
+        "political_stability": 75,
+        "education_human_capital": 92,
+        "diplomatic_influence": 98
+      },
+      "natural_resources": [
+        "terre rare",
+        "petrole",
+        "eau douce",
+        "Phosphate & Potasse",
+        "Titane",
+        "Silicium",
+        "fer",
+        "charbon",
+        "gaz",
+        "uranium",
+        "Aciérie",
+        "beton",
+        "sable de construction"
+      ],
+      "global_rank": 1
+    },
+    {
+      "name": "China",
+      "code": "CN",
+      "capital": "Beijing",
+      "region": "Asia",
+      "global_power_score": 91.9,
+      "geopolitical_ratings": {
+        "economic_power": 95,
+        "military_power": 94,
+        "monetary_stability": 82,
+        "industrial_capacity": 99,
+        "technological_level": 94,
+        "energy_independence": 72,
+        "environmental_resilience": 55,
+        "internal_security": 85,
+        "political_stability": 82,
+        "education_human_capital": 86,
+        "diplomatic_influence": 92
+      },
+      "natural_resources": [
+        "terre rare",
+        "petrole",
+        "eau douce",
+        "Phosphate & Potasse",
+        "Titane",
+        "Silicium",
+        "fer",
+        "sable de construction",
+        "beton",
+        "Aciérie",
+        "charbon",
+        "gaz",
+        "uranium"
+      ],
+      "global_rank": 2
+    },
+    {
+      "name": "France",
+      "code": "FR",
+      "capital": "Paris",
+      "region": "Europe",
+      "global_power_score": 84.9,
+      "geopolitical_ratings": {
+        "economic_power": 86,
+        "military_power": 84,
+        "monetary_stability": 90,
+        "industrial_capacity": 80,
+        "technological_level": 88,
+        "energy_independence": 75,
+        "environmental_resilience": 80,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 90,
+        "diplomatic_influence": 92
+      },
+      "natural_resources": [
+        "eau douce",
+        "Phosphate & Potasse",
+        "Aciérie",
+        "uranium",
+        "beton"
+      ],
+      "global_rank": 3
+    },
+    {
+      "name": "Germany",
+      "code": "DE",
+      "capital": "Berlin",
+      "region": "Europe",
+      "global_power_score": 84.0,
+      "geopolitical_ratings": {
+        "economic_power": 90,
+        "military_power": 72,
+        "monetary_stability": 92,
+        "industrial_capacity": 90,
+        "technological_level": 92,
+        "energy_independence": 45,
+        "environmental_resilience": 82,
+        "internal_security": 88,
+        "political_stability": 88,
+        "education_human_capital": 92,
+        "diplomatic_influence": 86
+      },
+      "natural_resources": [
+        "eau douce",
+        "charbon",
+        "Aciérie",
+        "Phosphate & Potasse",
+        "beton"
+      ],
+      "global_rank": 4
+    },
+    {
+      "name": "United Kingdom",
+      "code": "GB",
+      "capital": "London",
+      "region": "Europe",
+      "global_power_score": 83.4,
+      "geopolitical_ratings": {
+        "economic_power": 86,
+        "military_power": 82,
+        "monetary_stability": 90,
+        "industrial_capacity": 76,
+        "technological_level": 90,
+        "energy_independence": 60,
+        "environmental_resilience": 78,
+        "internal_security": 85,
+        "political_stability": 82,
+        "education_human_capital": 92,
+        "diplomatic_influence": 90
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce",
+        "charbon",
+        "Aciérie"
+      ],
+      "global_rank": 5
+    },
+    {
+      "name": "Japan",
+      "code": "JP",
+      "capital": "Tokyo",
+      "region": "Asia",
+      "global_power_score": 83.2,
+      "geopolitical_ratings": {
+        "economic_power": 88,
+        "military_power": 75,
+        "monetary_stability": 88,
+        "industrial_capacity": 88,
+        "technological_level": 95,
+        "energy_independence": 35,
+        "environmental_resilience": 80,
+        "internal_security": 95,
+        "political_stability": 90,
+        "education_human_capital": 94,
+        "diplomatic_influence": 82
+      },
+      "natural_resources": [
+        "eau douce",
+        "Aciérie",
+        "Silicium",
+        "terre rare"
+      ],
+      "global_rank": 6
+    },
+    {
+      "name": "India",
+      "code": "IN",
+      "capital": "New Delhi",
+      "region": "Asia",
+      "global_power_score": 81.6,
+      "geopolitical_ratings": {
+        "economic_power": 85,
+        "military_power": 88,
+        "monetary_stability": 70,
+        "industrial_capacity": 84,
+        "technological_level": 82,
+        "energy_independence": 60,
+        "environmental_resilience": 48,
+        "internal_security": 65,
+        "political_stability": 72,
+        "education_human_capital": 68,
+        "diplomatic_influence": 84
+      },
+      "natural_resources": [
+        "terre rare",
+        "petrole",
+        "eau douce",
+        "Titane",
+        "fer",
+        "charbon",
+        "gaz",
+        "uranium",
+        "Aciérie",
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 7
+    },
+    {
+      "name": "Canada",
+      "code": "CA",
+      "capital": "Ottawa",
+      "region": "Americas",
+      "global_power_score": 81.4,
+      "geopolitical_ratings": {
+        "economic_power": 84,
+        "military_power": 68,
+        "monetary_stability": 90,
+        "industrial_capacity": 76,
+        "technological_level": 88,
+        "energy_independence": 92,
+        "environmental_resilience": 88,
+        "internal_security": 90,
+        "political_stability": 90,
+        "education_human_capital": 92,
+        "diplomatic_influence": 84
+      },
+      "natural_resources": [
+        "terre rare",
+        "petrole",
+        "eau douce",
+        "Titane",
+        "Silicium",
+        "fer",
+        "charbon",
+        "gaz",
+        "uranium",
+        "Aciérie",
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 8
+    },
+    {
+      "name": "South Korea",
+      "code": "KR",
+      "capital": "Seoul",
+      "region": "Asia",
+      "global_power_score": 81.4,
+      "geopolitical_ratings": {
+        "economic_power": 82,
+        "military_power": 80,
+        "monetary_stability": 82,
+        "industrial_capacity": 89,
+        "technological_level": 96,
+        "energy_independence": 30,
+        "environmental_resilience": 72,
+        "internal_security": 92,
+        "political_stability": 84,
+        "education_human_capital": 96,
+        "diplomatic_influence": 76
+      },
+      "natural_resources": [
+        "eau douce",
+        "Aciérie",
+        "Silicium"
+      ],
+      "global_rank": 9
+    },
+    {
+      "name": "Australia",
+      "code": "AU",
+      "capital": "Canberra",
+      "region": "Oceania",
+      "global_power_score": 80.2,
+      "geopolitical_ratings": {
+        "economic_power": 82,
+        "military_power": 70,
+        "monetary_stability": 88,
+        "industrial_capacity": 72,
+        "technological_level": 86,
+        "energy_independence": 95,
+        "environmental_resilience": 78,
+        "internal_security": 92,
+        "political_stability": 92,
+        "education_human_capital": 92,
+        "diplomatic_influence": 80
+      },
+      "natural_resources": [
+        "terre rare",
+        "petrole",
+        "eau douce",
+        "Phosphate & Potasse",
+        "Titane",
+        "Silicium",
+        "fer",
+        "charbon",
+        "gaz",
+        "uranium",
+        "Aciérie"
+      ],
+      "global_rank": 10
+    },
+    {
+      "name": "Russia",
+      "code": "RU",
+      "capital": "Moscow",
+      "region": "Europe",
+      "global_power_score": 79.4,
+      "geopolitical_ratings": {
+        "economic_power": 72,
+        "military_power": 90,
+        "monetary_stability": 65,
+        "industrial_capacity": 78,
+        "technological_level": 82,
+        "energy_independence": 98,
+        "environmental_resilience": 62,
+        "internal_security": 70,
+        "political_stability": 70,
+        "education_human_capital": 84,
+        "diplomatic_influence": 82
+      },
+      "natural_resources": [
+        "terre rare",
+        "petrole",
+        "eau douce",
+        "Phosphate & Potasse",
+        "Titane",
+        "Silicium",
+        "fer",
+        "charbon",
+        "gaz",
+        "uranium",
+        "Aciérie"
+      ],
+      "global_rank": 11
+    },
+    {
+      "name": "Israel",
+      "code": "IL",
+      "capital": "Jerusalem",
+      "region": "Asia",
+      "global_power_score": 78.0,
+      "geopolitical_ratings": {
+        "economic_power": 78,
+        "military_power": 82,
+        "monetary_stability": 80,
+        "industrial_capacity": 72,
+        "technological_level": 94,
+        "energy_independence": 65,
+        "environmental_resilience": 70,
+        "internal_security": 60,
+        "political_stability": 62,
+        "education_human_capital": 90,
+        "diplomatic_influence": 74
+      },
+      "natural_resources": [
+        "gaz",
+        "Phosphate & Potasse",
+        "sable de construction"
+      ],
+      "global_rank": 12
+    },
+    {
+      "name": "Italy",
+      "code": "IT",
+      "capital": "Rome",
+      "region": "Europe",
+      "global_power_score": 78.0,
+      "geopolitical_ratings": {
+        "economic_power": 82,
+        "military_power": 72,
+        "monetary_stability": 88,
+        "industrial_capacity": 84,
+        "technological_level": 82,
+        "energy_independence": 40,
+        "environmental_resilience": 78,
+        "internal_security": 82,
+        "political_stability": 75,
+        "education_human_capital": 86,
+        "diplomatic_influence": 80
+      },
+      "natural_resources": [
+        "eau douce",
+        "gaz",
+        "Aciérie",
+        "beton"
+      ],
+      "global_rank": 13
+    },
+    {
+      "name": "Saudi Arabia",
+      "code": "SA",
+      "capital": "Riyadh",
+      "region": "Asia",
+      "global_power_score": 77.2,
+      "geopolitical_ratings": {
+        "economic_power": 80,
+        "military_power": 76,
+        "monetary_stability": 85,
+        "industrial_capacity": 68,
+        "technological_level": 70,
+        "energy_independence": 99,
+        "environmental_resilience": 45,
+        "internal_security": 82,
+        "political_stability": 80,
+        "education_human_capital": 75,
+        "diplomatic_influence": 78
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "Phosphate & Potasse",
+        "fer",
+        "sable de construction"
+      ],
+      "global_rank": 14
+    },
+    {
+      "name": "Turkey",
+      "code": "TR",
+      "capital": "Ankara",
+      "region": "Asia",
+      "global_power_score": 73.4,
+      "geopolitical_ratings": {
+        "economic_power": 75,
+        "military_power": 81,
+        "monetary_stability": 55,
+        "industrial_capacity": 78,
+        "technological_level": 76,
+        "energy_independence": 45,
+        "environmental_resilience": 60,
+        "internal_security": 68,
+        "political_stability": 64,
+        "education_human_capital": 72,
+        "diplomatic_influence": 80
+      },
+      "natural_resources": [
+        "terre rare",
+        "charbon",
+        "fer",
+        "eau douce",
+        "Aciérie",
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 15
+    },
+    {
+      "name": "Brazil",
+      "code": "BR",
+      "capital": "Brasilia",
+      "region": "Americas",
+      "global_power_score": 73.0,
+      "geopolitical_ratings": {
+        "economic_power": 78,
+        "military_power": 70,
+        "monetary_stability": 65,
+        "industrial_capacity": 74,
+        "technological_level": 70,
+        "energy_independence": 82,
+        "environmental_resilience": 68,
+        "internal_security": 52,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 78
+      },
+      "natural_resources": [
+        "terre rare",
+        "petrole",
+        "eau douce",
+        "Titane",
+        "Silicium",
+        "fer",
+        "charbon",
+        "gaz",
+        "uranium",
+        "Aciérie",
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 16
+    },
+    {
+      "name": "Iran",
+      "code": "IR",
+      "capital": "Tehran",
+      "region": "Asia",
+      "global_power_score": 69.9,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 78,
+        "monetary_stability": 45,
+        "industrial_capacity": 70,
+        "technological_level": 72,
+        "energy_independence": 96,
+        "environmental_resilience": 48,
+        "internal_security": 62,
+        "political_stability": 58,
+        "education_human_capital": 74,
+        "diplomatic_influence": 70
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "fer",
+        "Phosphate & Potasse",
+        "uranium",
+        "eau douce",
+        "Aciérie"
+      ],
+      "global_rank": 17
+    },
+    {
+      "name": "Albania",
+      "code": "AL",
+      "capital": "Tirana",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "petrole",
+        "eau douce",
+        "fer",
+        "charbon"
+      ],
+      "global_rank": 18
+    },
+    {
+      "name": "Andorra",
+      "code": "AD",
+      "capital": "Andorra la Vella",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 19
+    },
+    {
+      "name": "Austria",
+      "code": "AT",
+      "capital": "Vienna",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "eau douce",
+        "fer",
+        "Aciérie"
+      ],
+      "global_rank": 20
+    },
+    {
+      "name": "Belarus",
+      "code": "BY",
+      "capital": "Minsk",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "global_rank": 21
+    },
+    {
+      "name": "Belgium",
+      "code": "BE",
+      "capital": "Brussels",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "eau douce",
+        "Aciérie",
+        "beton",
+        "sable de construction"
+      ],
+      "global_rank": 22
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "code": "BA",
+      "capital": "Sarajevo",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "fer",
+        "charbon",
+        "eau douce",
+        "Aciérie"
+      ],
+      "global_rank": 23
+    },
+    {
+      "name": "Bulgaria",
+      "code": "BG",
+      "capital": "Sofia",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "eau douce",
+        "charbon",
+        "fer"
+      ],
+      "global_rank": 24
+    },
+    {
+      "name": "Croatia",
+      "code": "HR",
+      "capital": "Zagreb",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce"
+      ],
+      "global_rank": 25
+    },
+    {
+      "name": "Cyprus",
+      "code": "CY",
+      "capital": "Nicosia",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "sable de construction",
+        "eau douce"
+      ],
+      "global_rank": 26
+    },
+    {
+      "name": "Czech Republic",
+      "code": "CZ",
+      "capital": "Prague",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "charbon",
+        "uranium",
+        "eau douce",
+        "Aciérie"
+      ],
+      "global_rank": 27
+    },
+    {
+      "name": "Denmark",
+      "code": "DK",
+      "capital": "Copenhagen",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "sable de construction"
+      ],
+      "global_rank": 28
+    },
+    {
+      "name": "Estonia",
+      "code": "EE",
+      "capital": "Tallinn",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "sable de construction"
+      ],
+      "global_rank": 29
+    },
+    {
+      "name": "Finland",
+      "code": "FI",
+      "capital": "Helsinki",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "eau douce",
+        "fer",
+        "Phosphate & Potasse",
+        "Aciérie",
+        "Titane"
+      ],
+      "global_rank": 30
+    },
+    {
+      "name": "Greece",
+      "code": "GR",
+      "capital": "Athens",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "charbon",
+        "fer",
+        "eau douce"
+      ],
+      "global_rank": 31
+    },
+    {
+      "name": "Hungary",
+      "code": "HU",
+      "capital": "Budapest",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "gaz",
+        "eau douce",
+        "uranium",
+        "charbon"
+      ],
+      "global_rank": 32
+    },
+    {
+      "name": "Iceland",
+      "code": "IS",
+      "capital": "Reykjavik",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 33
+    },
+    {
+      "name": "Ireland",
+      "code": "IE",
+      "capital": "Dublin",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "eau douce",
+        "gaz"
+      ],
+      "global_rank": 34
+    },
+    {
+      "name": "Latvia",
+      "code": "LV",
+      "capital": "Riga",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 35
+    },
+    {
+      "name": "Liechtenstein",
+      "code": "LI",
+      "capital": "Vaduz",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 36
+    },
+    {
+      "name": "Lithuania",
+      "code": "LT",
+      "capital": "Vilnius",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 37
+    },
+    {
+      "name": "Luxembourg",
+      "code": "LU",
+      "capital": "Luxembourg",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "fer",
+        "Aciérie"
+      ],
+      "global_rank": 38
+    },
+    {
+      "name": "Malta",
+      "code": "MT",
+      "capital": "Valletta",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "sable de construction"
+      ],
+      "global_rank": 39
+    },
+    {
+      "name": "Moldova",
+      "code": "MD",
+      "capital": "Chisinau",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 40
+    },
+    {
+      "name": "Monaco",
+      "code": "MC",
+      "capital": "Monaco",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 41
+    },
+    {
+      "name": "Montenegro",
+      "code": "ME",
+      "capital": "Podgorica",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 42
+    },
+    {
+      "name": "Netherlands",
+      "code": "NL",
+      "capital": "Amsterdam",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "gaz",
+        "eau douce"
+      ],
+      "global_rank": 43
+    },
+    {
+      "name": "North Macedonia",
+      "code": "MK",
+      "capital": "Skopje",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "fer",
+        "eau douce"
+      ],
+      "global_rank": 44
+    },
+    {
+      "name": "Norway",
+      "code": "NO",
+      "capital": "Oslo",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce",
+        "Titane",
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 45
+    },
+    {
+      "name": "Poland",
+      "code": "PL",
+      "capital": "Warsaw",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "charbon",
+        "eau douce",
+        "Aciérie"
+      ],
+      "global_rank": 46
+    },
+    {
+      "name": "Portugal",
+      "code": "PT",
+      "capital": "Lisbon",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "eau douce",
+        "uranium"
+      ],
+      "global_rank": 47
+    },
+    {
+      "name": "Romania",
+      "code": "RO",
+      "capital": "Bucharest",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "charbon",
+        "eau douce",
+        "fer",
+        "uranium"
+      ],
+      "global_rank": 48
+    },
+    {
+      "name": "San Marino",
+      "code": "SM",
+      "capital": "San Marino",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "sable de construction"
+      ],
+      "global_rank": 49
+    },
+    {
+      "name": "Serbia",
+      "code": "RS",
+      "capital": "Belgrade",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "charbon",
+        "eau douce",
+        "fer"
+      ],
+      "global_rank": 50
+    },
+    {
+      "name": "Slovakia",
+      "code": "SK",
+      "capital": "Bratislava",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "eau douce",
+        "charbon",
+        "Aciérie"
+      ],
+      "global_rank": 51
+    },
+    {
+      "name": "Slovenia",
+      "code": "SI",
+      "capital": "Ljubljana",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "eau douce",
+        "charbon"
+      ],
+      "global_rank": 52
+    },
+    {
+      "name": "Spain",
+      "code": "ES",
+      "capital": "Madrid",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "eau douce",
+        "charbon",
+        "uranium",
+        "Aciérie",
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 53
+    },
+    {
+      "name": "Sweden",
+      "code": "SE",
+      "capital": "Stockholm",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "fer",
+        "eau douce",
+        "uranium",
+        "terre rare",
+        "Aciérie"
+      ],
+      "global_rank": 54
+    },
+    {
+      "name": "Switzerland",
+      "code": "CH",
+      "capital": "Bern",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 55
+    },
+    {
+      "name": "Ukraine",
+      "code": "UA",
+      "capital": "Kyiv",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [
+        "fer",
+        "charbon",
+        "gaz",
+        "uranium",
+        "Titane",
+        "eau douce",
+        "Aciérie"
+      ],
+      "global_rank": 56
+    },
+    {
+      "name": "Vatican City",
+      "code": "VA",
+      "capital": "Vatican City",
+      "region": "Europe",
+      "global_power_score": 66.0,
+      "geopolitical_ratings": {
+        "economic_power": 68,
+        "military_power": 55,
+        "monetary_stability": 78,
+        "industrial_capacity": 65,
+        "technological_level": 72,
+        "energy_independence": 45,
+        "environmental_resilience": 75,
+        "internal_security": 80,
+        "political_stability": 80,
+        "education_human_capital": 82,
+        "diplomatic_influence": 68
+      },
+      "natural_resources": [],
+      "global_rank": 57
+    },
+    {
+      "name": "Afghanistan",
+      "code": "AF",
+      "capital": "Kabul",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "terre rare",
+        "eau douce",
+        "fer",
+        "gaz",
+        "charbon"
+      ],
+      "global_rank": 58
+    },
+    {
+      "name": "Armenia",
+      "code": "AM",
+      "capital": "Yerevan",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "eau douce",
+        "fer"
+      ],
+      "global_rank": 59
+    },
+    {
+      "name": "Azerbaijan",
+      "code": "AZ",
+      "capital": "Baku",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce",
+        "fer"
+      ],
+      "global_rank": 60
+    },
+    {
+      "name": "Bahrain",
+      "code": "BH",
+      "capital": "Manama",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "global_rank": 61
+    },
+    {
+      "name": "Bangladesh",
+      "code": "BD",
+      "capital": "Dhaka",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "gaz",
+        "eau douce",
+        "charbon",
+        "sable de construction"
+      ],
+      "global_rank": 62
+    },
+    {
+      "name": "Bhutan",
+      "code": "BT",
+      "capital": "Thimphu",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 63
+    },
+    {
+      "name": "Brunei",
+      "code": "BN",
+      "capital": "Bandar Seri Begawan",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "global_rank": 64
+    },
+    {
+      "name": "Cambodia",
+      "code": "KH",
+      "capital": "Phnom Penh",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "eau douce",
+        "gaz",
+        "petrole",
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 65
+    },
+    {
+      "name": "Georgia",
+      "code": "GE",
+      "capital": "Tbilisi",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "eau douce",
+        "charbon",
+        "fer"
+      ],
+      "global_rank": 66
+    },
+    {
+      "name": "Indonesia",
+      "code": "ID",
+      "capital": "Jakarta",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "charbon",
+        "eau douce",
+        "fer",
+        "sable de construction"
+      ],
+      "global_rank": 67
+    },
+    {
+      "name": "Iraq",
+      "code": "IQ",
+      "capital": "Baghdad",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 68
+    },
+    {
+      "name": "Jordan",
+      "code": "JO",
+      "capital": "Amman",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "uranium"
+      ],
+      "global_rank": 69
+    },
+    {
+      "name": "Kazakhstan",
+      "code": "KZ",
+      "capital": "Astana",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "uranium",
+        "petrole",
+        "gaz",
+        "charbon",
+        "fer",
+        "Phosphate & Potasse",
+        "terre rare"
+      ],
+      "global_rank": 70
+    },
+    {
+      "name": "Kuwait",
+      "code": "KW",
+      "capital": "Kuwait City",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "global_rank": 71
+    },
+    {
+      "name": "Kyrgyzstan",
+      "code": "KG",
+      "capital": "Bishkek",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "eau douce",
+        "uranium",
+        "charbon"
+      ],
+      "global_rank": 72
+    },
+    {
+      "name": "Laos",
+      "code": "LA",
+      "capital": "Vientiane",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "eau douce",
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 73
+    },
+    {
+      "name": "Lebanon",
+      "code": "LB",
+      "capital": "Beirut",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "eau douce",
+        "gaz"
+      ],
+      "global_rank": 74
+    },
+    {
+      "name": "Malaysia",
+      "code": "MY",
+      "capital": "Kuala Lumpur",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce",
+        "Silicium"
+      ],
+      "global_rank": 75
+    },
+    {
+      "name": "Maldives",
+      "code": "MV",
+      "capital": "Male",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "sable de construction"
+      ],
+      "global_rank": 76
+    },
+    {
+      "name": "Mongolia",
+      "code": "MN",
+      "capital": "Ulaanbaatar",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "charbon",
+        "fer",
+        "uranium",
+        "terre rare"
+      ],
+      "global_rank": 77
+    },
+    {
+      "name": "Myanmar",
+      "code": "MM",
+      "capital": "Naypyidaw",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "terre rare",
+        "gaz",
+        "petrole",
+        "eau douce"
+      ],
+      "global_rank": 78
+    },
+    {
+      "name": "Nepal",
+      "code": "NP",
+      "capital": "Kathmandu",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 79
+    },
+    {
+      "name": "North Korea",
+      "code": "KP",
+      "capital": "Pyongyang",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "charbon",
+        "fer",
+        "rare earth"
+      ],
+      "global_rank": 80
+    },
+    {
+      "name": "Oman",
+      "code": "OM",
+      "capital": "Muscat",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "global_rank": 81
+    },
+    {
+      "name": "Pakistan",
+      "code": "PK",
+      "capital": "Islamabad",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "gaz",
+        "charbon",
+        "fer",
+        "eau douce"
+      ],
+      "global_rank": 82
+    },
+    {
+      "name": "Palestine",
+      "code": "PS",
+      "capital": "Ramallah",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "gaz",
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 83
+    },
+    {
+      "name": "Philippines",
+      "code": "PH",
+      "capital": "Manila",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "eau douce",
+        "petrole",
+        "gaz"
+      ],
+      "global_rank": 84
+    },
+    {
+      "name": "Qatar",
+      "code": "QA",
+      "capital": "Doha",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "global_rank": 85
+    },
+    {
+      "name": "Singapore",
+      "code": "SG",
+      "capital": "Singapore",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "sable de construction"
+      ],
+      "global_rank": 86
+    },
+    {
+      "name": "Sri Lanka",
+      "code": "LK",
+      "capital": "Sri Jayawardenepura Kotte",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "eau douce",
+        "Phosphate & Potasse",
+        "Titane"
+      ],
+      "global_rank": 87
+    },
+    {
+      "name": "Syria",
+      "code": "SY",
+      "capital": "Damascus",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 88
+    },
+    {
+      "name": "Taiwan",
+      "code": "TW",
+      "capital": "Taipei",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "Silicium",
+        "Aciérie",
+        "eau douce"
+      ],
+      "global_rank": 89
+    },
+    {
+      "name": "Tajikistan",
+      "code": "TJ",
+      "capital": "Dushanbe",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "eau douce",
+        "uranium"
+      ],
+      "global_rank": 90
+    },
+    {
+      "name": "Thailand",
+      "code": "TH",
+      "capital": "Bangkok",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "gaz",
+        "eau douce",
+        "Phosphate & Potasse",
+        "sable de construction"
+      ],
+      "global_rank": 91
+    },
+    {
+      "name": "Timor-Leste",
+      "code": "TL",
+      "capital": "Dili",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "global_rank": 92
+    },
+    {
+      "name": "Turkmenistan",
+      "code": "TM",
+      "capital": "Ashgabat",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "gaz",
+        "petrole"
+      ],
+      "global_rank": 93
+    },
+    {
+      "name": "United Arab Emirates",
+      "code": "AE",
+      "capital": "Abu Dhabi",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "global_rank": 94
+    },
+    {
+      "name": "Uzbekistan",
+      "code": "UZ",
+      "capital": "Tashkent",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "gaz",
+        "uranium",
+        "petrole",
+        "charbon",
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 95
+    },
+    {
+      "name": "Vietnam",
+      "code": "VN",
+      "capital": "Hanoi",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "terre rare",
+        "petrole",
+        "gaz",
+        "charbon",
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "global_rank": 96
+    },
+    {
+      "name": "Yemen",
+      "code": "YE",
+      "capital": "Sanaa",
+      "region": "Asia",
+      "global_power_score": 58.9,
+      "geopolitical_ratings": {
+        "economic_power": 58,
+        "military_power": 58,
+        "monetary_stability": 62,
+        "industrial_capacity": 58,
+        "technological_level": 62,
+        "energy_independence": 50,
+        "environmental_resilience": 58,
+        "internal_security": 68,
+        "political_stability": 65,
+        "education_human_capital": 68,
+        "diplomatic_influence": 58
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "global_rank": 97
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "code": "AG",
+      "capital": "St. John's",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "sable de construction"
+      ],
+      "global_rank": 98
+    },
+    {
+      "name": "Argentina",
+      "code": "AR",
+      "capital": "Buenos Aires",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "terre rare",
+        "petrole",
+        "eau douce",
+        "gaz",
+        "uranium",
+        "fer",
+        "Aciérie"
+      ],
+      "global_rank": 99
+    },
+    {
+      "name": "Bahamas",
+      "code": "BS",
+      "capital": "Nassau",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "sable de construction"
+      ],
+      "global_rank": 100
+    },
+    {
+      "name": "Barbados",
+      "code": "BB",
+      "capital": "Bridgetown",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "global_rank": 101
+    },
+    {
+      "name": "Belize",
+      "code": "BZ",
+      "capital": "Belmopan",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "eau douce",
+        "petrole"
+      ],
+      "global_rank": 102
+    },
+    {
+      "name": "Bolivia",
+      "code": "BO",
+      "capital": "Sucre",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "gaz",
+        "petrole",
+        "fer",
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "global_rank": 103
+    },
+    {
+      "name": "Chile",
+      "code": "CL",
+      "capital": "Santiago",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "fer",
+        "eau douce",
+        "Phosphate & Potasse",
+        "petrole",
+        "gaz"
+      ],
+      "global_rank": 104
+    },
+    {
+      "name": "Colombia",
+      "code": "CO",
+      "capital": "Bogota",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "charbon",
+        "eau douce",
+        "fer"
+      ],
+      "global_rank": 105
+    },
+    {
+      "name": "Costa Rica",
+      "code": "CR",
+      "capital": "San Jose",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 106
+    },
+    {
+      "name": "Cuba",
+      "code": "CU",
+      "capital": "Havana",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "petrole",
+        "eau douce",
+        "fer",
+        "Silicium"
+      ],
+      "global_rank": 107
+    },
+    {
+      "name": "Dominica",
+      "code": "DM",
+      "capital": "Roseau",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 108
+    },
+    {
+      "name": "Dominican Republic",
+      "code": "DO",
+      "capital": "Santo Domingo",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "fer",
+        "eau douce"
+      ],
+      "global_rank": 109
+    },
+    {
+      "name": "Ecuador",
+      "code": "EC",
+      "capital": "Quito",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "petrole",
+        "eau douce"
+      ],
+      "global_rank": 110
+    },
+    {
+      "name": "El Salvador",
+      "code": "SV",
+      "capital": "San Salvador",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 111
+    },
+    {
+      "name": "Grenada",
+      "code": "GD",
+      "capital": "St. George's",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 112
+    },
+    {
+      "name": "Guatemala",
+      "code": "GT",
+      "capital": "Guatemala City",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "petrole",
+        "eau douce"
+      ],
+      "global_rank": 113
+    },
+    {
+      "name": "Guyana",
+      "code": "GY",
+      "capital": "Georgetown",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce"
+      ],
+      "global_rank": 114
+    },
+    {
+      "name": "Haiti",
+      "code": "HT",
+      "capital": "Port-au-Prince",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 115
+    },
+    {
+      "name": "Honduras",
+      "code": "HN",
+      "capital": "Tegucigalpa",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "eau douce",
+        "charbon"
+      ],
+      "global_rank": 116
+    },
+    {
+      "name": "Jamaica",
+      "code": "JM",
+      "capital": "Kingston",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 117
+    },
+    {
+      "name": "Mexico",
+      "code": "MX",
+      "capital": "Mexico City",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce",
+        "fer",
+        "Phosphate & Potasse",
+        "Aciérie"
+      ],
+      "global_rank": 118
+    },
+    {
+      "name": "Nicaragua",
+      "code": "NI",
+      "capital": "Managua",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 119
+    },
+    {
+      "name": "Panama",
+      "code": "PA",
+      "capital": "Panama City",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 120
+    },
+    {
+      "name": "Paraguay",
+      "code": "PY",
+      "capital": "Asuncion",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 121
+    },
+    {
+      "name": "Peru",
+      "code": "PE",
+      "capital": "Lima",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "fer",
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "global_rank": 122
+    },
+    {
+      "name": "Saint Kitts and Nevis",
+      "code": "KN",
+      "capital": "Basseterre",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 123
+    },
+    {
+      "name": "Saint Lucia",
+      "code": "LC",
+      "capital": "Castries",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 124
+    },
+    {
+      "name": "Saint Vincent and the Grenadines",
+      "code": "VC",
+      "capital": "Kingstown",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 125
+    },
+    {
+      "name": "Suriname",
+      "code": "SR",
+      "capital": "Paramaribo",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "petrole",
+        "eau douce"
+      ],
+      "global_rank": 126
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "code": "TT",
+      "capital": "Port of Spain",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "global_rank": 127
+    },
+    {
+      "name": "Uruguay",
+      "code": "UY",
+      "capital": "Montevideo",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 128
+    },
+    {
+      "name": "Venezuela",
+      "code": "VE",
+      "capital": "Caracas",
+      "region": "Americas",
+      "global_power_score": 54.4,
+      "geopolitical_ratings": {
+        "economic_power": 55,
+        "military_power": 48,
+        "monetary_stability": 60,
+        "industrial_capacity": 52,
+        "technological_level": 56,
+        "energy_independence": 60,
+        "environmental_resilience": 64,
+        "internal_security": 58,
+        "political_stability": 62,
+        "education_human_capital": 66,
+        "diplomatic_influence": 55
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "fer",
+        "eau douce",
+        "Aciérie"
+      ],
+      "global_rank": 129
+    },
+    {
+      "name": "Fiji",
+      "code": "FJ",
+      "capital": "Suva",
+      "region": "Oceania",
+      "global_power_score": 49.9,
+      "geopolitical_ratings": {
+        "economic_power": 50,
+        "military_power": 35,
+        "monetary_stability": 65,
+        "industrial_capacity": 40,
+        "technological_level": 55,
+        "energy_independence": 55,
+        "environmental_resilience": 75,
+        "internal_security": 85,
+        "political_stability": 85,
+        "education_human_capital": 72,
+        "diplomatic_influence": 48
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 130
+    },
+    {
+      "name": "Kiribati",
+      "code": "KI",
+      "capital": "South Tarawa",
+      "region": "Oceania",
+      "global_power_score": 49.9,
+      "geopolitical_ratings": {
+        "economic_power": 50,
+        "military_power": 35,
+        "monetary_stability": 65,
+        "industrial_capacity": 40,
+        "technological_level": 55,
+        "energy_independence": 55,
+        "environmental_resilience": 75,
+        "internal_security": 85,
+        "political_stability": 85,
+        "education_human_capital": 72,
+        "diplomatic_influence": 48
+      },
+      "natural_resources": [
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 131
+    },
+    {
+      "name": "Marshall Islands",
+      "code": "MH",
+      "capital": "Majuro",
+      "region": "Oceania",
+      "global_power_score": 49.9,
+      "geopolitical_ratings": {
+        "economic_power": 50,
+        "military_power": 35,
+        "monetary_stability": 65,
+        "industrial_capacity": 40,
+        "technological_level": 55,
+        "energy_independence": 55,
+        "environmental_resilience": 75,
+        "internal_security": 85,
+        "political_stability": 85,
+        "education_human_capital": 72,
+        "diplomatic_influence": 48
+      },
+      "natural_resources": [
+        "sable de construction"
+      ],
+      "global_rank": 132
+    },
+    {
+      "name": "Micronesia",
+      "code": "FM",
+      "capital": "Palikir",
+      "region": "Oceania",
+      "global_power_score": 49.9,
+      "geopolitical_ratings": {
+        "economic_power": 50,
+        "military_power": 35,
+        "monetary_stability": 65,
+        "industrial_capacity": 40,
+        "technological_level": 55,
+        "energy_independence": 55,
+        "environmental_resilience": 75,
+        "internal_security": 85,
+        "political_stability": 85,
+        "education_human_capital": 72,
+        "diplomatic_influence": 48
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 133
+    },
+    {
+      "name": "Nauru",
+      "code": "NR",
+      "capital": "Yaren",
+      "region": "Oceania",
+      "global_power_score": 49.9,
+      "geopolitical_ratings": {
+        "economic_power": 50,
+        "military_power": 35,
+        "monetary_stability": 65,
+        "industrial_capacity": 40,
+        "technological_level": 55,
+        "energy_independence": 55,
+        "environmental_resilience": 75,
+        "internal_security": 85,
+        "political_stability": 85,
+        "education_human_capital": 72,
+        "diplomatic_influence": 48
+      },
+      "natural_resources": [
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 134
+    },
+    {
+      "name": "New Zealand",
+      "code": "NZ",
+      "capital": "Wellington",
+      "region": "Oceania",
+      "global_power_score": 49.9,
+      "geopolitical_ratings": {
+        "economic_power": 50,
+        "military_power": 35,
+        "monetary_stability": 65,
+        "industrial_capacity": 40,
+        "technological_level": 55,
+        "energy_independence": 55,
+        "environmental_resilience": 75,
+        "internal_security": 85,
+        "political_stability": 85,
+        "education_human_capital": 72,
+        "diplomatic_influence": 48
+      },
+      "natural_resources": [
+        "eau douce",
+        "gaz",
+        "fer",
+        "charbon"
+      ],
+      "global_rank": 135
+    },
+    {
+      "name": "Palau",
+      "code": "PW",
+      "capital": "Ngerulmud",
+      "region": "Oceania",
+      "global_power_score": 49.9,
+      "geopolitical_ratings": {
+        "economic_power": 50,
+        "military_power": 35,
+        "monetary_stability": 65,
+        "industrial_capacity": 40,
+        "technological_level": 55,
+        "energy_independence": 55,
+        "environmental_resilience": 75,
+        "internal_security": 85,
+        "political_stability": 85,
+        "education_human_capital": 72,
+        "diplomatic_influence": 48
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 136
+    },
+    {
+      "name": "Papua New Guinea",
+      "code": "PG",
+      "capital": "Port Moresby",
+      "region": "Oceania",
+      "global_power_score": 49.9,
+      "geopolitical_ratings": {
+        "economic_power": 50,
+        "military_power": 35,
+        "monetary_stability": 65,
+        "industrial_capacity": 40,
+        "technological_level": 55,
+        "energy_independence": 55,
+        "environmental_resilience": 75,
+        "internal_security": 85,
+        "political_stability": 85,
+        "education_human_capital": 72,
+        "diplomatic_influence": 48
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce"
+      ],
+      "global_rank": 137
+    },
+    {
+      "name": "Samoa",
+      "code": "WS",
+      "capital": "Apia",
+      "region": "Oceania",
+      "global_power_score": 49.9,
+      "geopolitical_ratings": {
+        "economic_power": 50,
+        "military_power": 35,
+        "monetary_stability": 65,
+        "industrial_capacity": 40,
+        "technological_level": 55,
+        "energy_independence": 55,
+        "environmental_resilience": 75,
+        "internal_security": 85,
+        "political_stability": 85,
+        "education_human_capital": 72,
+        "diplomatic_influence": 48
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 138
+    },
+    {
+      "name": "Solomon Islands",
+      "code": "SB",
+      "capital": "Honiara",
+      "region": "Oceania",
+      "global_power_score": 49.9,
+      "geopolitical_ratings": {
+        "economic_power": 50,
+        "military_power": 35,
+        "monetary_stability": 65,
+        "industrial_capacity": 40,
+        "technological_level": 55,
+        "energy_independence": 55,
+        "environmental_resilience": 75,
+        "internal_security": 85,
+        "political_stability": 85,
+        "education_human_capital": 72,
+        "diplomatic_influence": 48
+      },
+      "natural_resources": [
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 139
+    },
+    {
+      "name": "Tonga",
+      "code": "TO",
+      "capital": "Nuku'alofa",
+      "region": "Oceania",
+      "global_power_score": 49.9,
+      "geopolitical_ratings": {
+        "economic_power": 50,
+        "military_power": 35,
+        "monetary_stability": 65,
+        "industrial_capacity": 40,
+        "technological_level": 55,
+        "energy_independence": 55,
+        "environmental_resilience": 75,
+        "internal_security": 85,
+        "political_stability": 85,
+        "education_human_capital": 72,
+        "diplomatic_influence": 48
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 140
+    },
+    {
+      "name": "Tuvalu",
+      "code": "TV",
+      "capital": "Funafuti",
+      "region": "Oceania",
+      "global_power_score": 49.9,
+      "geopolitical_ratings": {
+        "economic_power": 50,
+        "military_power": 35,
+        "monetary_stability": 65,
+        "industrial_capacity": 40,
+        "technological_level": 55,
+        "energy_independence": 55,
+        "environmental_resilience": 75,
+        "internal_security": 85,
+        "political_stability": 85,
+        "education_human_capital": 72,
+        "diplomatic_influence": 48
+      },
+      "natural_resources": [
+        "sable de construction"
+      ],
+      "global_rank": 141
+    },
+    {
+      "name": "Vanuatu",
+      "code": "VU",
+      "capital": "Port Vila",
+      "region": "Oceania",
+      "global_power_score": 49.9,
+      "geopolitical_ratings": {
+        "economic_power": 50,
+        "military_power": 35,
+        "monetary_stability": 65,
+        "industrial_capacity": 40,
+        "technological_level": 55,
+        "energy_independence": 55,
+        "environmental_resilience": 75,
+        "internal_security": 85,
+        "political_stability": 85,
+        "education_human_capital": 72,
+        "diplomatic_influence": 48
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 142
+    },
+    {
+      "name": "Algeria",
+      "code": "DZ",
+      "capital": "Algiers",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "Phosphate & Potasse",
+        "fer"
+      ],
+      "global_rank": 143
+    },
+    {
+      "name": "Angola",
+      "code": "AO",
+      "capital": "Luanda",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "petrole",
+        "eau douce",
+        "fer",
+        "uranium",
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 144
+    },
+    {
+      "name": "Benin",
+      "code": "BJ",
+      "capital": "Porto-Novo",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "petrole",
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "global_rank": 145
+    },
+    {
+      "name": "Botswana",
+      "code": "BW",
+      "capital": "Gaborone",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "charbon",
+        "fer",
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 146
+    },
+    {
+      "name": "Burkina Faso",
+      "code": "BF",
+      "capital": "Ouagadougou",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "eau douce",
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 147
+    },
+    {
+      "name": "Burundi",
+      "code": "BI",
+      "capital": "Gitega",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "eau douce",
+        "Phosphate & Potasse",
+        "terre rare"
+      ],
+      "global_rank": 148
+    },
+    {
+      "name": "Cabo Verde",
+      "code": "CV",
+      "capital": "Praia",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "sable de construction"
+      ],
+      "global_rank": 149
+    },
+    {
+      "name": "Cameroon",
+      "code": "CM",
+      "capital": "Yaounde",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce",
+        "fer",
+        "uranium",
+        "Titane"
+      ],
+      "global_rank": 150
+    },
+    {
+      "name": "Central African Republic",
+      "code": "CF",
+      "capital": "Bangui",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "uranium",
+        "eau douce"
+      ],
+      "global_rank": 151
+    },
+    {
+      "name": "Chad",
+      "code": "TD",
+      "capital": "N'Djamena",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "petrole",
+        "uranium"
+      ],
+      "global_rank": 152
+    },
+    {
+      "name": "Comoros",
+      "code": "KM",
+      "capital": "Moroni",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 153
+    },
+    {
+      "name": "Congo (Congo-Brazzaville)",
+      "code": "CG",
+      "capital": "Brazzaville",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "global_rank": 154
+    },
+    {
+      "name": "Democratic Republic of the Congo",
+      "code": "CD",
+      "capital": "Kinshasa",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce",
+        "uranium",
+        "fer",
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 155
+    },
+    {
+      "name": "Djibouti",
+      "code": "DJ",
+      "capital": "Djibouti",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 156
+    },
+    {
+      "name": "Egypt",
+      "code": "EG",
+      "capital": "Cairo",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "Phosphate & Potasse",
+        "fer",
+        "eau douce",
+        "sable de construction"
+      ],
+      "global_rank": 157
+    },
+    {
+      "name": "Equatorial Guinea",
+      "code": "GQ",
+      "capital": "Malabo",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "global_rank": 158
+    },
+    {
+      "name": "Eritrea",
+      "code": "ER",
+      "capital": "Asmara",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "global_rank": 159
+    },
+    {
+      "name": "Eswatini",
+      "code": "SZ",
+      "capital": "Mbabane",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "charbon"
+      ],
+      "global_rank": 160
+    },
+    {
+      "name": "Ethiopia",
+      "code": "ET",
+      "capital": "Addis Ababa",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "eau douce",
+        "gaz"
+      ],
+      "global_rank": 161
+    },
+    {
+      "name": "Gabon",
+      "code": "GA",
+      "capital": "Libreville",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "fer",
+        "uranium",
+        "eau douce"
+      ],
+      "global_rank": 162
+    },
+    {
+      "name": "Gambia",
+      "code": "GM",
+      "capital": "Banjul",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "sable de construction",
+        "Titane"
+      ],
+      "global_rank": 163
+    },
+    {
+      "name": "Ghana",
+      "code": "GH",
+      "capital": "Accra",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce"
+      ],
+      "global_rank": 164
+    },
+    {
+      "name": "Guinea",
+      "code": "GN",
+      "capital": "Conakry",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "fer",
+        "uranium",
+        "eau douce"
+      ],
+      "global_rank": 165
+    },
+    {
+      "name": "Guinea-Bissau",
+      "code": "GW",
+      "capital": "Bissau",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "petrole"
+      ],
+      "global_rank": 166
+    },
+    {
+      "name": "Ivory Coast",
+      "code": "CI",
+      "capital": "Yamoussoukro",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce",
+        "fer"
+      ],
+      "global_rank": 167
+    },
+    {
+      "name": "Kenya",
+      "code": "KE",
+      "capital": "Nairobi",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "eau douce",
+        "Titane",
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 168
+    },
+    {
+      "name": "Lesotho",
+      "code": "LS",
+      "capital": "Maseru",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 169
+    },
+    {
+      "name": "Liberia",
+      "code": "LR",
+      "capital": "Monrovia",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "fer",
+        "eau douce"
+      ],
+      "global_rank": 170
+    },
+    {
+      "name": "Libya",
+      "code": "LY",
+      "capital": "Tripoli",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "global_rank": 171
+    },
+    {
+      "name": "Madagascar",
+      "code": "MG",
+      "capital": "Antananarivo",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "terre rare",
+        "Titane",
+        "Phosphate & Potasse",
+        "charbon",
+        "eau douce"
+      ],
+      "global_rank": 172
+    },
+    {
+      "name": "Malawi",
+      "code": "MW",
+      "capital": "Lilongwe",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "uranium",
+        "eau douce"
+      ],
+      "global_rank": 173
+    },
+    {
+      "name": "Mali",
+      "code": "ML",
+      "capital": "Bamako",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "uranium",
+        "eau douce"
+      ],
+      "global_rank": 174
+    },
+    {
+      "name": "Mauritania",
+      "code": "MR",
+      "capital": "Nouakchott",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "fer",
+        "Phosphate & Potasse",
+        "petrole",
+        "gaz",
+        "uranium"
+      ],
+      "global_rank": 175
+    },
+    {
+      "name": "Mauritius",
+      "code": "MU",
+      "capital": "Port Louis",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 176
+    },
+    {
+      "name": "Morocco",
+      "code": "MA",
+      "capital": "Rabat",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "fer"
+      ],
+      "global_rank": 177
+    },
+    {
+      "name": "Mozambique",
+      "code": "MZ",
+      "capital": "Maputo",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "gaz",
+        "charbon",
+        "Titane",
+        "eau douce"
+      ],
+      "global_rank": 178
+    },
+    {
+      "name": "Namibia",
+      "code": "NA",
+      "capital": "Windhoek",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "uranium",
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 179
+    },
+    {
+      "name": "Niger",
+      "code": "NE",
+      "capital": "Niamey",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "uranium",
+        "petrole",
+        "Phosphate & Potasse"
+      ],
+      "global_rank": 180
+    },
+    {
+      "name": "Nigeria",
+      "code": "NG",
+      "capital": "Abuja",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "charbon",
+        "fer",
+        "eau douce"
+      ],
+      "global_rank": 181
+    },
+    {
+      "name": "Rwanda",
+      "code": "RW",
+      "capital": "Kigali",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "eau douce",
+        "gaz"
+      ],
+      "global_rank": 182
+    },
+    {
+      "name": "Sao Tome and Principe",
+      "code": "ST",
+      "capital": "Sao Tome",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "petrole"
+      ],
+      "global_rank": 183
+    },
+    {
+      "name": "Senegal",
+      "code": "SN",
+      "capital": "Dakar",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "petrole",
+        "gaz",
+        "Titane"
+      ],
+      "global_rank": 184
+    },
+    {
+      "name": "Seychelles",
+      "code": "SC",
+      "capital": "Victoria",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "eau douce"
+      ],
+      "global_rank": 185
+    },
+    {
+      "name": "Sierra Leone",
+      "code": "SL",
+      "capital": "Freetown",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "Titane",
+        "fer",
+        "eau douce"
+      ],
+      "global_rank": 186
+    },
+    {
+      "name": "Somalia",
+      "code": "SO",
+      "capital": "Mogadishu",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "uranium",
+        "fer",
+        "gaz",
+        "petrole"
+      ],
+      "global_rank": 187
+    },
+    {
+      "name": "South Africa",
+      "code": "ZA",
+      "capital": "Pretoria",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "charbon",
+        "fer",
+        "Titane",
+        "uranium",
+        "Phosphate & Potasse",
+        "Aciérie",
+        "terre rare"
+      ],
+      "global_rank": 188
+    },
+    {
+      "name": "South Sudan",
+      "code": "SS",
+      "capital": "Juba",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "petrole",
+        "eau douce"
+      ],
+      "global_rank": 189
+    },
+    {
+      "name": "Sudan",
+      "code": "SD",
+      "capital": "Khartoum",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "petrole",
+        "eau douce",
+        "fer"
+      ],
+      "global_rank": 190
+    },
+    {
+      "name": "Tanzania",
+      "code": "TZ",
+      "capital": "Dodoma",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "gaz",
+        "Phosphate & Potasse",
+        "uranium",
+        "eau douce"
+      ],
+      "global_rank": 191
+    },
+    {
+      "name": "Togo",
+      "code": "TG",
+      "capital": "Lome",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "global_rank": 192
+    },
+    {
+      "name": "Tunisia",
+      "code": "TN",
+      "capital": "Tunis",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "petrole",
+        "gaz",
+        "fer"
+      ],
+      "global_rank": 193
+    },
+    {
+      "name": "Uganda",
+      "code": "UG",
+      "capital": "Kampala",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "petrole",
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "global_rank": 194
+    },
+    {
+      "name": "Zambia",
+      "code": "ZM",
+      "capital": "Lusaka",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "eau douce",
+        "uranium",
+        "charbon"
+      ],
+      "global_rank": 195
+    },
+    {
+      "name": "Zimbabwe",
+      "code": "ZW",
+      "capital": "Harare",
+      "region": "Africa",
+      "global_power_score": 41.8,
+      "geopolitical_ratings": {
+        "economic_power": 40,
+        "military_power": 42,
+        "monetary_stability": 45,
+        "industrial_capacity": 38,
+        "technological_level": 38,
+        "energy_independence": 48,
+        "environmental_resilience": 52,
+        "internal_security": 48,
+        "political_stability": 48,
+        "education_human_capital": 45,
+        "diplomatic_influence": 46
+      },
+      "natural_resources": [
+        "charbon",
+        "fer",
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "global_rank": 196
+    }
+  ]
+}

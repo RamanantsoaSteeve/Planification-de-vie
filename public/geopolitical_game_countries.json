@@ -1,0 +1,5260 @@
+{
+  "description": "Geopolitical strategy game dataset featuring natural resources, tourism ratings, cultural influence (globalization), resource sustainability, and diplomatic alliances/conflicts for ~190+ countries.",
+  "total_countries": 196,
+  "resource_whitelist": [
+    "terre rare",
+    "petrole",
+    "eau douce",
+    "Phosphate & Potasse",
+    "Titane",
+    "Silicium",
+    "fer",
+    "sable de construction",
+    "beton",
+    "Aciérie",
+    "charbon",
+    "gaz",
+    "uranium"
+  ],
+  "countries": [
+    {
+      "name": "United States",
+      "code": "US",
+      "region": "Americas",
+      "natural_resources": [
+        "terre rare",
+        "petrole",
+        "eau douce",
+        "Phosphate & Potasse",
+        "Titane",
+        "Silicium",
+        "fer",
+        "charbon",
+        "gaz",
+        "uranium",
+        "Aciérie",
+        "beton",
+        "sable de construction"
+      ],
+      "tourism_rating": 92,
+      "cultural_influence_rating": 99,
+      "resource_sustainability_rating": 75,
+      "main_alliances": [
+        "CA",
+        "GB",
+        "JP",
+        "KR",
+        "DE",
+        "FR",
+        "AU",
+        "IL",
+        "MX",
+        "IT",
+        "ES",
+        "NL",
+        "PL",
+        "SA",
+        "TW"
+      ],
+      "main_conflicts": [
+        "CN",
+        "RU",
+        "IR",
+        "KP"
+      ]
+    },
+    {
+      "name": "China",
+      "code": "CN",
+      "region": "Asia",
+      "natural_resources": [
+        "terre rare",
+        "petrole",
+        "eau douce",
+        "Phosphate & Potasse",
+        "Titane",
+        "Silicium",
+        "fer",
+        "sable de construction",
+        "beton",
+        "Aciérie",
+        "charbon",
+        "gaz",
+        "uranium"
+      ],
+      "tourism_rating": 85,
+      "cultural_influence_rating": 88,
+      "resource_sustainability_rating": 60,
+      "main_alliances": [
+        "RU",
+        "PK",
+        "KP",
+        "IR",
+        "SA",
+        "ZA",
+        "BR",
+        "VN",
+        "SG",
+        "KZ",
+        "AO",
+        "KH",
+        "LA",
+        "MM",
+        "BY"
+      ],
+      "main_conflicts": [
+        "US",
+        "TW",
+        "IN",
+        "JP",
+        "PH"
+      ]
+    },
+    {
+      "name": "France",
+      "code": "FR",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce",
+        "Phosphate & Potasse",
+        "Aciérie",
+        "uranium",
+        "beton"
+      ],
+      "tourism_rating": 99,
+      "cultural_influence_rating": 96,
+      "resource_sustainability_rating": 70,
+      "main_alliances": [
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "BE",
+        "NL",
+        "JP",
+        "CA",
+        "AU",
+        "MA",
+        "CI",
+        "IN",
+        "SE",
+        "GR"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Germany",
+      "code": "DE",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce",
+        "charbon",
+        "Aciérie",
+        "Phosphate & Potasse",
+        "beton"
+      ],
+      "tourism_rating": 88,
+      "cultural_influence_rating": 90,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "US",
+        "IT",
+        "NL",
+        "BE",
+        "GB",
+        "PL",
+        "ES",
+        "AT",
+        "CH",
+        "JP",
+        "KR",
+        "CZ",
+        "SE",
+        "DK"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "United Kingdom",
+      "code": "GB",
+      "region": "Europe",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce",
+        "charbon",
+        "Aciérie"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Japan",
+      "code": "JP",
+      "region": "Asia",
+      "natural_resources": [
+        "eau douce",
+        "Aciérie",
+        "Silicium",
+        "terre rare"
+      ],
+      "tourism_rating": 94,
+      "cultural_influence_rating": 95,
+      "resource_sustainability_rating": 40,
+      "main_alliances": [
+        "US",
+        "KR",
+        "AU",
+        "GB",
+        "TW",
+        "DE",
+        "FR",
+        "CA",
+        "IN",
+        "SG",
+        "PH",
+        "VN",
+        "TH",
+        "ID",
+        "MY"
+      ],
+      "main_conflicts": [
+        "CN",
+        "KP",
+        "RU"
+      ]
+    },
+    {
+      "name": "India",
+      "code": "IN",
+      "region": "Asia",
+      "natural_resources": [
+        "terre rare",
+        "petrole",
+        "eau douce",
+        "Titane",
+        "fer",
+        "charbon",
+        "gaz",
+        "uranium",
+        "Aciérie",
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 82,
+      "cultural_influence_rating": 90,
+      "resource_sustainability_rating": 55,
+      "main_alliances": [
+        "US",
+        "RU",
+        "FR",
+        "JP",
+        "AU",
+        "AE",
+        "IL",
+        "DE",
+        "GB",
+        "SG",
+        "BD",
+        "NP",
+        "BT",
+        "VN",
+        "ZA"
+      ],
+      "main_conflicts": [
+        "PK",
+        "CN"
+      ]
+    },
+    {
+      "name": "Canada",
+      "code": "CA",
+      "region": "Americas",
+      "natural_resources": [
+        "terre rare",
+        "petrole",
+        "eau douce",
+        "Titane",
+        "Silicium",
+        "fer",
+        "charbon",
+        "gaz",
+        "uranium",
+        "Aciérie",
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "South Korea",
+      "code": "KR",
+      "region": "Asia",
+      "natural_resources": [
+        "eau douce",
+        "Aciérie",
+        "Silicium"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": [
+        "KP"
+      ]
+    },
+    {
+      "name": "Australia",
+      "code": "AU",
+      "region": "Oceania",
+      "natural_resources": [
+        "terre rare",
+        "petrole",
+        "eau douce",
+        "Phosphate & Potasse",
+        "Titane",
+        "Silicium",
+        "fer",
+        "charbon",
+        "gaz",
+        "uranium",
+        "Aciérie"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 65,
+      "resource_sustainability_rating": 75,
+      "main_alliances": [
+        "AU",
+        "NZ",
+        "US",
+        "GB",
+        "JP"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Russia",
+      "code": "RU",
+      "region": "Europe",
+      "natural_resources": [
+        "terre rare",
+        "petrole",
+        "eau douce",
+        "Phosphate & Potasse",
+        "Titane",
+        "Silicium",
+        "fer",
+        "charbon",
+        "gaz",
+        "uranium",
+        "Aciérie"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 82,
+      "resource_sustainability_rating": 95,
+      "main_alliances": [
+        "CN",
+        "BY",
+        "IR",
+        "KP",
+        "SY",
+        "KZ",
+        "KG",
+        "TJ",
+        "AM",
+        "VN",
+        "IN",
+        "VE",
+        "CU",
+        "MM",
+        "DZ"
+      ],
+      "main_conflicts": [
+        "UA",
+        "US",
+        "GB",
+        "PL",
+        "DE",
+        "FR",
+        "JP"
+      ]
+    },
+    {
+      "name": "Israel",
+      "code": "IL",
+      "region": "Asia",
+      "natural_resources": [
+        "gaz",
+        "Phosphate & Potasse",
+        "sable de construction"
+      ],
+      "tourism_rating": 78,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 60,
+      "main_alliances": [
+        "US",
+        "DE",
+        "GB",
+        "FR",
+        "IN",
+        "AE",
+        "BH",
+        "MA",
+        "JO",
+        "EG",
+        "GR",
+        "CY",
+        "CA",
+        "AU",
+        "IT"
+      ],
+      "main_conflicts": [
+        "IR",
+        "PS",
+        "SY",
+        "LB"
+      ]
+    },
+    {
+      "name": "Italy",
+      "code": "IT",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce",
+        "gaz",
+        "Aciérie",
+        "beton"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Saudi Arabia",
+      "code": "SA",
+      "region": "Asia",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "Phosphate & Potasse",
+        "fer",
+        "sable de construction"
+      ],
+      "tourism_rating": 72,
+      "cultural_influence_rating": 78,
+      "resource_sustainability_rating": 85,
+      "main_alliances": [
+        "US",
+        "AE",
+        "EG",
+        "BH",
+        "KW",
+        "OM",
+        "CN",
+        "PK",
+        "FR",
+        "GB",
+        "JP",
+        "KR",
+        "JO",
+        "MA",
+        "IQ"
+      ],
+      "main_conflicts": [
+        "IR",
+        "YE"
+      ]
+    },
+    {
+      "name": "Turkey",
+      "code": "TR",
+      "region": "Asia",
+      "natural_resources": [
+        "terre rare",
+        "charbon",
+        "fer",
+        "eau douce",
+        "Aciérie",
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 90,
+      "cultural_influence_rating": 86,
+      "resource_sustainability_rating": 60,
+      "main_alliances": [
+        "AZ",
+        "QA",
+        "US",
+        "DE",
+        "UA",
+        "PK",
+        "SO",
+        "LY",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "HU",
+        "KZ",
+        "UZ"
+      ],
+      "main_conflicts": [
+        "ARM",
+        "SY",
+        "GR",
+        "CY"
+      ]
+    },
+    {
+      "name": "Brazil",
+      "code": "BR",
+      "region": "Americas",
+      "natural_resources": [
+        "terre rare",
+        "petrole",
+        "eau douce",
+        "Titane",
+        "Silicium",
+        "fer",
+        "charbon",
+        "gaz",
+        "uranium",
+        "Aciérie",
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 84,
+      "cultural_influence_rating": 92,
+      "resource_sustainability_rating": 88,
+      "main_alliances": [
+        "AR",
+        "US",
+        "CN",
+        "DE",
+        "FR",
+        "PT",
+        "CL",
+        "UY",
+        "PY",
+        "MX",
+        "ZA",
+        "RU",
+        "IN",
+        "AO",
+        "ES"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Iran",
+      "code": "IR",
+      "region": "Asia",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "fer",
+        "Phosphate & Potasse",
+        "uranium",
+        "eau douce",
+        "Aciérie"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Albania",
+      "code": "AL",
+      "region": "Europe",
+      "natural_resources": [
+        "petrole",
+        "eau douce",
+        "fer",
+        "charbon"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Andorra",
+      "code": "AD",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Austria",
+      "code": "AT",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce",
+        "fer",
+        "Aciérie"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Belarus",
+      "code": "BY",
+      "region": "Europe",
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "UA",
+        "US"
+      ]
+    },
+    {
+      "name": "Belgium",
+      "code": "BE",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce",
+        "Aciérie",
+        "beton",
+        "sable de construction"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "code": "BA",
+      "region": "Europe",
+      "natural_resources": [
+        "fer",
+        "charbon",
+        "eau douce",
+        "Aciérie"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Bulgaria",
+      "code": "BG",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce",
+        "charbon",
+        "fer"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Croatia",
+      "code": "HR",
+      "region": "Europe",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Cyprus",
+      "code": "CY",
+      "region": "Europe",
+      "natural_resources": [
+        "sable de construction",
+        "eau douce"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Czech Republic",
+      "code": "CZ",
+      "region": "Europe",
+      "natural_resources": [
+        "charbon",
+        "uranium",
+        "eau douce",
+        "Aciérie"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Denmark",
+      "code": "DK",
+      "region": "Europe",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "sable de construction"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Estonia",
+      "code": "EE",
+      "region": "Europe",
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "sable de construction"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Finland",
+      "code": "FI",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce",
+        "fer",
+        "Phosphate & Potasse",
+        "Aciérie",
+        "Titane"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Greece",
+      "code": "GR",
+      "region": "Europe",
+      "natural_resources": [
+        "charbon",
+        "fer",
+        "eau douce"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Hungary",
+      "code": "HU",
+      "region": "Europe",
+      "natural_resources": [
+        "gaz",
+        "eau douce",
+        "uranium",
+        "charbon"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Iceland",
+      "code": "IS",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Ireland",
+      "code": "IE",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce",
+        "gaz"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Latvia",
+      "code": "LV",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Liechtenstein",
+      "code": "LI",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Lithuania",
+      "code": "LT",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Luxembourg",
+      "code": "LU",
+      "region": "Europe",
+      "natural_resources": [
+        "fer",
+        "Aciérie"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Malta",
+      "code": "MT",
+      "region": "Europe",
+      "natural_resources": [
+        "sable de construction"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Moldova",
+      "code": "MD",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Monaco",
+      "code": "MC",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Montenegro",
+      "code": "ME",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Netherlands",
+      "code": "NL",
+      "region": "Europe",
+      "natural_resources": [
+        "gaz",
+        "eau douce"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "North Macedonia",
+      "code": "MK",
+      "region": "Europe",
+      "natural_resources": [
+        "fer",
+        "eau douce"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Norway",
+      "code": "NO",
+      "region": "Europe",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce",
+        "Titane",
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Poland",
+      "code": "PL",
+      "region": "Europe",
+      "natural_resources": [
+        "charbon",
+        "eau douce",
+        "Aciérie"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Portugal",
+      "code": "PT",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce",
+        "uranium"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Romania",
+      "code": "RO",
+      "region": "Europe",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "charbon",
+        "eau douce",
+        "fer",
+        "uranium"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "San Marino",
+      "code": "SM",
+      "region": "Europe",
+      "natural_resources": [
+        "sable de construction"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Serbia",
+      "code": "RS",
+      "region": "Europe",
+      "natural_resources": [
+        "charbon",
+        "eau douce",
+        "fer"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Slovakia",
+      "code": "SK",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce",
+        "charbon",
+        "Aciérie"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Slovenia",
+      "code": "SI",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce",
+        "charbon"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Spain",
+      "code": "ES",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce",
+        "charbon",
+        "uranium",
+        "Aciérie",
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Sweden",
+      "code": "SE",
+      "region": "Europe",
+      "natural_resources": [
+        "fer",
+        "eau douce",
+        "uranium",
+        "terre rare",
+        "Aciérie"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Switzerland",
+      "code": "CH",
+      "region": "Europe",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Ukraine",
+      "code": "UA",
+      "region": "Europe",
+      "natural_resources": [
+        "fer",
+        "charbon",
+        "gaz",
+        "uranium",
+        "Titane",
+        "eau douce",
+        "Aciérie"
+      ],
+      "tourism_rating": 45,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "US",
+        "PL",
+        "GB",
+        "DE",
+        "FR",
+        "CA",
+        "LT",
+        "LV",
+        "EE",
+        "RO",
+        "CZ",
+        "NL",
+        "JP",
+        "TR",
+        "SE"
+      ],
+      "main_conflicts": [
+        "RU",
+        "BY"
+      ]
+    },
+    {
+      "name": "Vatican City",
+      "code": "VA",
+      "region": "Europe",
+      "natural_resources": [],
+      "tourism_rating": 75,
+      "cultural_influence_rating": 75,
+      "resource_sustainability_rating": 68,
+      "main_alliances": [
+        "FR",
+        "DE",
+        "US",
+        "GB",
+        "IT",
+        "ES",
+        "NL",
+        "BE",
+        "PL",
+        "AT"
+      ],
+      "main_conflicts": [
+        "RU"
+      ]
+    },
+    {
+      "name": "Afghanistan",
+      "code": "AF",
+      "region": "Asia",
+      "natural_resources": [
+        "terre rare",
+        "eau douce",
+        "fer",
+        "gaz",
+        "charbon"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Armenia",
+      "code": "AM",
+      "region": "Asia",
+      "natural_resources": [
+        "eau douce",
+        "fer"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Azerbaijan",
+      "code": "AZ",
+      "region": "Asia",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce",
+        "fer"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Bahrain",
+      "code": "BH",
+      "region": "Asia",
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Bangladesh",
+      "code": "BD",
+      "region": "Asia",
+      "natural_resources": [
+        "gaz",
+        "eau douce",
+        "charbon",
+        "sable de construction"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Bhutan",
+      "code": "BT",
+      "region": "Asia",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Brunei",
+      "code": "BN",
+      "region": "Asia",
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Cambodia",
+      "code": "KH",
+      "region": "Asia",
+      "natural_resources": [
+        "eau douce",
+        "gaz",
+        "petrole",
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Georgia",
+      "code": "GE",
+      "region": "Asia",
+      "natural_resources": [
+        "eau douce",
+        "charbon",
+        "fer"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Indonesia",
+      "code": "ID",
+      "region": "Asia",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "charbon",
+        "eau douce",
+        "fer",
+        "sable de construction"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Iraq",
+      "code": "IQ",
+      "region": "Asia",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Jordan",
+      "code": "JO",
+      "region": "Asia",
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "uranium"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Kazakhstan",
+      "code": "KZ",
+      "region": "Asia",
+      "natural_resources": [
+        "uranium",
+        "petrole",
+        "gaz",
+        "charbon",
+        "fer",
+        "Phosphate & Potasse",
+        "terre rare"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Kuwait",
+      "code": "KW",
+      "region": "Asia",
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Kyrgyzstan",
+      "code": "KG",
+      "region": "Asia",
+      "natural_resources": [
+        "eau douce",
+        "uranium",
+        "charbon"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Laos",
+      "code": "LA",
+      "region": "Asia",
+      "natural_resources": [
+        "eau douce",
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Lebanon",
+      "code": "LB",
+      "region": "Asia",
+      "natural_resources": [
+        "eau douce",
+        "gaz"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Malaysia",
+      "code": "MY",
+      "region": "Asia",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce",
+        "Silicium"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Maldives",
+      "code": "MV",
+      "region": "Asia",
+      "natural_resources": [
+        "sable de construction"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Mongolia",
+      "code": "MN",
+      "region": "Asia",
+      "natural_resources": [
+        "charbon",
+        "fer",
+        "uranium",
+        "terre rare"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Myanmar",
+      "code": "MM",
+      "region": "Asia",
+      "natural_resources": [
+        "terre rare",
+        "gaz",
+        "petrole",
+        "eau douce"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Nepal",
+      "code": "NP",
+      "region": "Asia",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "North Korea",
+      "code": "KP",
+      "region": "Asia",
+      "natural_resources": [
+        "charbon",
+        "fer",
+        "rare earth"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Oman",
+      "code": "OM",
+      "region": "Asia",
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Pakistan",
+      "code": "PK",
+      "region": "Asia",
+      "natural_resources": [
+        "gaz",
+        "charbon",
+        "fer",
+        "eau douce"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Palestine",
+      "code": "PS",
+      "region": "Asia",
+      "natural_resources": [
+        "gaz",
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Philippines",
+      "code": "PH",
+      "region": "Asia",
+      "natural_resources": [
+        "eau douce",
+        "petrole",
+        "gaz"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Qatar",
+      "code": "QA",
+      "region": "Asia",
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Singapore",
+      "code": "SG",
+      "region": "Asia",
+      "natural_resources": [
+        "sable de construction"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Sri Lanka",
+      "code": "LK",
+      "region": "Asia",
+      "natural_resources": [
+        "eau douce",
+        "Phosphate & Potasse",
+        "Titane"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Syria",
+      "code": "SY",
+      "region": "Asia",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Taiwan",
+      "code": "TW",
+      "region": "Asia",
+      "natural_resources": [
+        "Silicium",
+        "Aciérie",
+        "eau douce"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Tajikistan",
+      "code": "TJ",
+      "region": "Asia",
+      "natural_resources": [
+        "eau douce",
+        "uranium"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Thailand",
+      "code": "TH",
+      "region": "Asia",
+      "natural_resources": [
+        "gaz",
+        "eau douce",
+        "Phosphate & Potasse",
+        "sable de construction"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Timor-Leste",
+      "code": "TL",
+      "region": "Asia",
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Turkmenistan",
+      "code": "TM",
+      "region": "Asia",
+      "natural_resources": [
+        "gaz",
+        "petrole"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "United Arab Emirates",
+      "code": "AE",
+      "region": "Asia",
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Uzbekistan",
+      "code": "UZ",
+      "region": "Asia",
+      "natural_resources": [
+        "gaz",
+        "uranium",
+        "petrole",
+        "charbon",
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Vietnam",
+      "code": "VN",
+      "region": "Asia",
+      "natural_resources": [
+        "terre rare",
+        "petrole",
+        "gaz",
+        "charbon",
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Yemen",
+      "code": "YE",
+      "region": "Asia",
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "tourism_rating": 65,
+      "cultural_influence_rating": 68,
+      "resource_sustainability_rating": 62,
+      "main_alliances": [
+        "CN",
+        "JP",
+        "IN",
+        "US",
+        "SG",
+        "KR",
+        "TH",
+        "MY",
+        "VN",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "code": "AG",
+      "region": "Americas",
+      "natural_resources": [
+        "sable de construction"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Argentina",
+      "code": "AR",
+      "region": "Americas",
+      "natural_resources": [
+        "terre rare",
+        "petrole",
+        "eau douce",
+        "gaz",
+        "uranium",
+        "fer",
+        "Aciérie"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Bahamas",
+      "code": "BS",
+      "region": "Americas",
+      "natural_resources": [
+        "sable de construction"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Barbados",
+      "code": "BB",
+      "region": "Americas",
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Belize",
+      "code": "BZ",
+      "region": "Americas",
+      "natural_resources": [
+        "eau douce",
+        "petrole"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Bolivia",
+      "code": "BO",
+      "region": "Americas",
+      "natural_resources": [
+        "gaz",
+        "petrole",
+        "fer",
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Chile",
+      "code": "CL",
+      "region": "Americas",
+      "natural_resources": [
+        "fer",
+        "eau douce",
+        "Phosphate & Potasse",
+        "petrole",
+        "gaz"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Colombia",
+      "code": "CO",
+      "region": "Americas",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "charbon",
+        "eau douce",
+        "fer"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Costa Rica",
+      "code": "CR",
+      "region": "Americas",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Cuba",
+      "code": "CU",
+      "region": "Americas",
+      "natural_resources": [
+        "petrole",
+        "eau douce",
+        "fer",
+        "Silicium"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Dominica",
+      "code": "DM",
+      "region": "Americas",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Dominican Republic",
+      "code": "DO",
+      "region": "Americas",
+      "natural_resources": [
+        "fer",
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Ecuador",
+      "code": "EC",
+      "region": "Americas",
+      "natural_resources": [
+        "petrole",
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "El Salvador",
+      "code": "SV",
+      "region": "Americas",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Grenada",
+      "code": "GD",
+      "region": "Americas",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Guatemala",
+      "code": "GT",
+      "region": "Americas",
+      "natural_resources": [
+        "petrole",
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Guyana",
+      "code": "GY",
+      "region": "Americas",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Haiti",
+      "code": "HT",
+      "region": "Americas",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Honduras",
+      "code": "HN",
+      "region": "Americas",
+      "natural_resources": [
+        "eau douce",
+        "charbon"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Jamaica",
+      "code": "JM",
+      "region": "Americas",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Mexico",
+      "code": "MX",
+      "region": "Americas",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce",
+        "fer",
+        "Phosphate & Potasse",
+        "Aciérie"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Nicaragua",
+      "code": "NI",
+      "region": "Americas",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Panama",
+      "code": "PA",
+      "region": "Americas",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Paraguay",
+      "code": "PY",
+      "region": "Americas",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Peru",
+      "code": "PE",
+      "region": "Americas",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "fer",
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Saint Kitts and Nevis",
+      "code": "KN",
+      "region": "Americas",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Saint Lucia",
+      "code": "LC",
+      "region": "Americas",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Saint Vincent and the Grenadines",
+      "code": "VC",
+      "region": "Americas",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Suriname",
+      "code": "SR",
+      "region": "Americas",
+      "natural_resources": [
+        "petrole",
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "code": "TT",
+      "region": "Americas",
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Uruguay",
+      "code": "UY",
+      "region": "Americas",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Venezuela",
+      "code": "VE",
+      "region": "Americas",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "fer",
+        "eau douce",
+        "Aciérie"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 70,
+      "resource_sustainability_rating": 72,
+      "main_alliances": [
+        "US",
+        "CA",
+        "MX",
+        "BR",
+        "AR",
+        "CL",
+        "CO",
+        "PE",
+        "ES",
+        "FR"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Fiji",
+      "code": "FJ",
+      "region": "Oceania",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 65,
+      "resource_sustainability_rating": 75,
+      "main_alliances": [
+        "AU",
+        "NZ",
+        "US",
+        "GB",
+        "JP"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Kiribati",
+      "code": "KI",
+      "region": "Oceania",
+      "natural_resources": [
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 65,
+      "resource_sustainability_rating": 75,
+      "main_alliances": [
+        "AU",
+        "NZ",
+        "US",
+        "GB",
+        "JP"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Marshall Islands",
+      "code": "MH",
+      "region": "Oceania",
+      "natural_resources": [
+        "sable de construction"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 65,
+      "resource_sustainability_rating": 75,
+      "main_alliances": [
+        "AU",
+        "NZ",
+        "US",
+        "GB",
+        "JP"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Micronesia",
+      "code": "FM",
+      "region": "Oceania",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 65,
+      "resource_sustainability_rating": 75,
+      "main_alliances": [
+        "AU",
+        "NZ",
+        "US",
+        "GB",
+        "JP"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Nauru",
+      "code": "NR",
+      "region": "Oceania",
+      "natural_resources": [
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 65,
+      "resource_sustainability_rating": 75,
+      "main_alliances": [
+        "AU",
+        "NZ",
+        "US",
+        "GB",
+        "JP"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "New Zealand",
+      "code": "NZ",
+      "region": "Oceania",
+      "natural_resources": [
+        "eau douce",
+        "gaz",
+        "fer",
+        "charbon"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 65,
+      "resource_sustainability_rating": 75,
+      "main_alliances": [
+        "AU",
+        "NZ",
+        "US",
+        "GB",
+        "JP"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Palau",
+      "code": "PW",
+      "region": "Oceania",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 65,
+      "resource_sustainability_rating": 75,
+      "main_alliances": [
+        "AU",
+        "NZ",
+        "US",
+        "GB",
+        "JP"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Papua New Guinea",
+      "code": "PG",
+      "region": "Oceania",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 65,
+      "resource_sustainability_rating": 75,
+      "main_alliances": [
+        "AU",
+        "NZ",
+        "US",
+        "GB",
+        "JP"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Samoa",
+      "code": "WS",
+      "region": "Oceania",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 65,
+      "resource_sustainability_rating": 75,
+      "main_alliances": [
+        "AU",
+        "NZ",
+        "US",
+        "GB",
+        "JP"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Solomon Islands",
+      "code": "SB",
+      "region": "Oceania",
+      "natural_resources": [
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 65,
+      "resource_sustainability_rating": 75,
+      "main_alliances": [
+        "AU",
+        "NZ",
+        "US",
+        "GB",
+        "JP"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Tonga",
+      "code": "TO",
+      "region": "Oceania",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 65,
+      "resource_sustainability_rating": 75,
+      "main_alliances": [
+        "AU",
+        "NZ",
+        "US",
+        "GB",
+        "JP"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Tuvalu",
+      "code": "TV",
+      "region": "Oceania",
+      "natural_resources": [
+        "sable de construction"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 65,
+      "resource_sustainability_rating": 75,
+      "main_alliances": [
+        "AU",
+        "NZ",
+        "US",
+        "GB",
+        "JP"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Vanuatu",
+      "code": "VU",
+      "region": "Oceania",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 68,
+      "cultural_influence_rating": 65,
+      "resource_sustainability_rating": 75,
+      "main_alliances": [
+        "AU",
+        "NZ",
+        "US",
+        "GB",
+        "JP"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Algeria",
+      "code": "DZ",
+      "region": "Africa",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "Phosphate & Potasse",
+        "fer"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Angola",
+      "code": "AO",
+      "region": "Africa",
+      "natural_resources": [
+        "petrole",
+        "eau douce",
+        "fer",
+        "uranium",
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Benin",
+      "code": "BJ",
+      "region": "Africa",
+      "natural_resources": [
+        "petrole",
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Botswana",
+      "code": "BW",
+      "region": "Africa",
+      "natural_resources": [
+        "charbon",
+        "fer",
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Burkina Faso",
+      "code": "BF",
+      "region": "Africa",
+      "natural_resources": [
+        "eau douce",
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Burundi",
+      "code": "BI",
+      "region": "Africa",
+      "natural_resources": [
+        "eau douce",
+        "Phosphate & Potasse",
+        "terre rare"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Cabo Verde",
+      "code": "CV",
+      "region": "Africa",
+      "natural_resources": [
+        "sable de construction"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Cameroon",
+      "code": "CM",
+      "region": "Africa",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce",
+        "fer",
+        "uranium",
+        "Titane"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Central African Republic",
+      "code": "CF",
+      "region": "Africa",
+      "natural_resources": [
+        "uranium",
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Chad",
+      "code": "TD",
+      "region": "Africa",
+      "natural_resources": [
+        "petrole",
+        "uranium"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Comoros",
+      "code": "KM",
+      "region": "Africa",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Congo (Congo-Brazzaville)",
+      "code": "CG",
+      "region": "Africa",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Democratic Republic of the Congo",
+      "code": "CD",
+      "region": "Africa",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce",
+        "uranium",
+        "fer",
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Djibouti",
+      "code": "DJ",
+      "region": "Africa",
+      "natural_resources": [
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Egypt",
+      "code": "EG",
+      "region": "Africa",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "Phosphate & Potasse",
+        "fer",
+        "eau douce",
+        "sable de construction"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Equatorial Guinea",
+      "code": "GQ",
+      "region": "Africa",
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Eritrea",
+      "code": "ER",
+      "region": "Africa",
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Eswatini",
+      "code": "SZ",
+      "region": "Africa",
+      "natural_resources": [
+        "charbon"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Ethiopia",
+      "code": "ET",
+      "region": "Africa",
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "eau douce",
+        "gaz"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Gabon",
+      "code": "GA",
+      "region": "Africa",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "fer",
+        "uranium",
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Gambia",
+      "code": "GM",
+      "region": "Africa",
+      "natural_resources": [
+        "sable de construction",
+        "Titane"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Ghana",
+      "code": "GH",
+      "region": "Africa",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Guinea",
+      "code": "GN",
+      "region": "Africa",
+      "natural_resources": [
+        "fer",
+        "uranium",
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Guinea-Bissau",
+      "code": "GW",
+      "region": "Africa",
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "petrole"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Ivory Coast",
+      "code": "CI",
+      "region": "Africa",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "eau douce",
+        "fer"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Kenya",
+      "code": "KE",
+      "region": "Africa",
+      "natural_resources": [
+        "eau douce",
+        "Titane",
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Lesotho",
+      "code": "LS",
+      "region": "Africa",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Liberia",
+      "code": "LR",
+      "region": "Africa",
+      "natural_resources": [
+        "fer",
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Libya",
+      "code": "LY",
+      "region": "Africa",
+      "natural_resources": [
+        "petrole",
+        "gaz"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Madagascar",
+      "code": "MG",
+      "region": "Africa",
+      "natural_resources": [
+        "terre rare",
+        "petrole",
+        "gaz",
+        "Titane",
+        "Phosphate & Potasse",
+        "charbon",
+        "eau douce"
+      ],
+      "tourism_rating": 62,
+      "cultural_influence_rating": 50,
+      "resource_sustainability_rating": 80,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "IN",
+        "ZA",
+        "MU",
+        "DE",
+        "JP",
+        "RU",
+        "AE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Malawi",
+      "code": "MW",
+      "region": "Africa",
+      "natural_resources": [
+        "uranium",
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Mali",
+      "code": "ML",
+      "region": "Africa",
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "uranium",
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Mauritania",
+      "code": "MR",
+      "region": "Africa",
+      "natural_resources": [
+        "fer",
+        "Phosphate & Potasse",
+        "petrole",
+        "gaz",
+        "uranium"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Mauritius",
+      "code": "MU",
+      "region": "Africa",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Morocco",
+      "code": "MA",
+      "region": "Africa",
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "fer"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Mozambique",
+      "code": "MZ",
+      "region": "Africa",
+      "natural_resources": [
+        "gaz",
+        "charbon",
+        "Titane",
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Namibia",
+      "code": "NA",
+      "region": "Africa",
+      "natural_resources": [
+        "uranium",
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Niger",
+      "code": "NE",
+      "region": "Africa",
+      "natural_resources": [
+        "uranium",
+        "petrole",
+        "Phosphate & Potasse"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Nigeria",
+      "code": "NG",
+      "region": "Africa",
+      "natural_resources": [
+        "petrole",
+        "gaz",
+        "charbon",
+        "fer",
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Rwanda",
+      "code": "RW",
+      "region": "Africa",
+      "natural_resources": [
+        "eau douce",
+        "gaz"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Sao Tome and Principe",
+      "code": "ST",
+      "region": "Africa",
+      "natural_resources": [
+        "petrole"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Senegal",
+      "code": "SN",
+      "region": "Africa",
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "petrole",
+        "gaz",
+        "Titane"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Seychelles",
+      "code": "SC",
+      "region": "Africa",
+      "natural_resources": [
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Sierra Leone",
+      "code": "SL",
+      "region": "Africa",
+      "natural_resources": [
+        "Titane",
+        "fer",
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Somalia",
+      "code": "SO",
+      "region": "Africa",
+      "natural_resources": [
+        "uranium",
+        "fer",
+        "gaz",
+        "petrole"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "South Africa",
+      "code": "ZA",
+      "region": "Africa",
+      "natural_resources": [
+        "charbon",
+        "fer",
+        "Titane",
+        "uranium",
+        "Phosphate & Potasse",
+        "Aciérie",
+        "terre rare"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "South Sudan",
+      "code": "SS",
+      "region": "Africa",
+      "natural_resources": [
+        "petrole",
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Sudan",
+      "code": "SD",
+      "region": "Africa",
+      "natural_resources": [
+        "petrole",
+        "eau douce",
+        "fer"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Tanzania",
+      "code": "TZ",
+      "region": "Africa",
+      "natural_resources": [
+        "gaz",
+        "Phosphate & Potasse",
+        "uranium",
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Togo",
+      "code": "TG",
+      "region": "Africa",
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Tunisia",
+      "code": "TN",
+      "region": "Africa",
+      "natural_resources": [
+        "Phosphate & Potasse",
+        "petrole",
+        "gaz",
+        "fer"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Uganda",
+      "code": "UG",
+      "region": "Africa",
+      "natural_resources": [
+        "petrole",
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Zambia",
+      "code": "ZM",
+      "region": "Africa",
+      "natural_resources": [
+        "eau douce",
+        "uranium",
+        "charbon"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    },
+    {
+      "name": "Zimbabwe",
+      "code": "ZW",
+      "region": "Africa",
+      "natural_resources": [
+        "charbon",
+        "fer",
+        "Phosphate & Potasse",
+        "eau douce"
+      ],
+      "tourism_rating": 55,
+      "cultural_influence_rating": 52,
+      "resource_sustainability_rating": 65,
+      "main_alliances": [
+        "FR",
+        "CN",
+        "US",
+        "ZA",
+        "EG",
+        "DZ",
+        "MA",
+        "NG",
+        "AO",
+        "KE"
+      ],
+      "main_conflicts": []
+    }
+  ]
+}

@@ -1,1 +1,14 @@
-<router-outlet></router-outlet>
+<!-- Écran d'avertissement global (s'affiche uniquement en mode portrait sur mobile) -->
+<div class="fixed inset-0 bg-slate-950 z-50 flex flex-col items-center justify-center p-6 text-center text-amber-200 portrait:flex landscape:hidden">
+  <div class="text-6xl mb-4 animate-bounce">📱🔄</div>
+  <h2 class="text-xl font-bold mb-2 uppercase">Mode Paysage Requis</h2>
+  <p class="text-sm text-slate-400">Veuillez tourner votre téléphone à l'horizontale pour jouer.</p>
+</div>
+
+<!-- Conteneur principal de votre jeu/application qui s'adapte en paysage -->
+<div class="w-full h-screen overflow-hidden portrait:hidden landscape:flex landscape:flex-col">
+  
+  <!-- Votre HUD supérieur, votre carte en arrière-plan, vos modales, etc. -->
+  <router-outlet></router-outlet>
+
+</div>
